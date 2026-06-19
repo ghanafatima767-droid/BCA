@@ -1,0 +1,50 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "S_i_f48siOpIPfX97_Xkn"
+uri = "file://artifacts/bca-website/public/images/hero.png"
+type = "image"
+title = "Hero section modern classroom"
+
+[[generated]]
+id = "A5KN83kAajH43ZdYF3wwp"
+uri = "file://artifacts/bca-website/public/images/spoken.png"
+type = "image"
+title = "Student speaking on stage"
+
+[[generated]]
+id = "_lqCqFbCYfhLr0kVzGGrV"
+uri = "file://artifacts/bca-website/public/images/gallery-1.png"
+type = "image"
+title = "Students learning engaged"
+
+[[generated]]
+id = "MItxtPjThLymiT_jdAQb6"
+uri = "file://artifacts/bca-website/public/images/gallery-2.png"
+type = "image"
+title = "Teacher leading class"
+
+[[generated]]
+id = "hRr8isBjRJRqMLgki8sZM"
+uri = "file://artifacts/bca-website/public/images/gallery-3.png"
+type = "image"
+title = "Group conversation practice"
+
+[[generated]]
+id = "NDGi80po0iVw9U68ZN0k3"
+uri = "file://artifacts/bca-website/public/images/gallery-4.png"
+type = "image"
+title = "Student speech confident"
+
+[[generated]]
+id = "qx4HOuG2bjAJq1dl86VsY"
+uri = "file://artifacts/bca-website/public/images/gallery-5.png"
+type = "image"
+title = "Students studying at desks"
+
+[[generated]]
+id = "11Nz9Cx3ZxWUhkTcV-e8y"
+uri = "file://artifacts/bca-website/public/images/gallery-6.png"
+type = "image"
+title = "Academy exterior night"

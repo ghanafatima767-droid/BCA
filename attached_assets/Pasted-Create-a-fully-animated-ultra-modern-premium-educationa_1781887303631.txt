@@ -1,0 +1,205 @@
+Create a fully animated, ultra-modern, premium educational website for "BCA (Brilliant Coaching Academy & Spoken English)", located in Green Acres Town, Mardan, Pakistan.
+
+Brand Identity:
+
+* Academy Name: BCA (Brilliant Coaching Academy and Spoken English)
+* Tagline: "Learn Skills, Speak Confidently, Succeed Globally"
+* Industry: Education, Coaching & Spoken English Training
+* Style: Modern, Youthful, Motivational, High-Impact Learning Center
+
+Color Palette (Attractive Modern Theme):
+
+* Electric Blue (#2563EB)
+* Neon Green Accent (#22C55E)
+* White (#FFFFFF)
+* Dark Navy (#0B1220)
+* Soft Gradient Blue-Green Backgrounds
+
+Typography:
+
+* Montserrat Extra Bold for headings
+* Poppins for body text
+
+Website Goal:
+
+* Attract students for English speaking & coaching programs
+* Build trust and modern identity
+* Generate admissions and inquiries
+
+Design Requirements:
+
+* Fully animated modern website
+* Premium UI/UX design
+* Smooth scroll transitions
+* Section-by-section slide animations
+* Parallax background effects
+* Glassmorphism cards
+* Floating UI elements
+* Modern gradient backgrounds
+* Mobile-first responsive design
+* Fast loading and SEO optimized
+
+IMPORTANT ANIMATION STYLE:
+
+* Every section must have different entrance animation:
+
+  * Hero: Zoom-in + fade
+  * About: Slide from left
+  * Courses: Card flip animation
+  * Reviews: Auto sliding carousel
+  * Gallery: Masonry fade-in grid
+* Smooth scrolling between sections
+* Hover glow effects on buttons
+
+Navigation:
+
+* Sticky modern navbar
+* Smooth scroll links
+* Active section indicator
+* Transparent blur background
+
+Menu:
+
+* Home
+* About
+* Courses
+* Spoken English
+* Reviews
+* Gallery
+* Contact
+
+Hero Section:
+
+* Full-screen modern animated background
+* Students learning English speaking in classroom
+* AI-generated modern academy visuals
+* Floating letters (A, B, C animations for English learning theme)
+
+Headline:
+"Speak English Confidently & Build Your Future"
+
+Subheadline:
+"Professional Coaching, Spoken English Training & Academic Success Programs"
+
+CTA Buttons:
+
+* Join Now
+* Explore Courses
+
+About Section:
+
+* Modern storytelling layout
+* Academy introduction
+* Focus on spoken English + coaching success
+* Animated counters:
+
+  * Students Trained
+  * Success Rate
+  * Courses Offered
+
+Courses Section:
+Modern animated cards:
+
+* Spoken English Course
+* Basic English Grammar
+* IELTS Preparation Basics
+* Matric Coaching
+* FSC Coaching
+* Confidence Building Program
+* Interview Preparation
+* Personality Development
+
+Each card must include:
+
+* Hover glow effect
+* Flip animation
+* Icon-based design
+
+Why Choose BCA:
+
+* Improve English Speaking Skills
+* Confidence Building
+* Experienced Coaching Style
+* Friendly Learning Environment
+* Practical Learning Sessions
+* Affordable Fee Structure
+
+Reviews Section:
+Since there are limited real reviews, generate realistic testimonial cards like:
+
+* “Best academy for spoken English improvement”
+* “Very friendly teachers and great environment”
+* “Helped me improve my confidence in speaking English”
+
+Design:
+
+* Auto sliding testimonial carousel
+* Star rating animations
+* Glassmorphism cards
+
+Gallery Section:
+Since real photos are not available, use:
+
+* AI-generated classroom images
+* English speaking practice sessions
+* Modern coaching environment
+* Students interacting in class
+
+Use:
+
+* Masonry layout
+* Hover zoom effect
+* Smooth fade transitions
+
+Contact Section:
+Create professional inquiry form:
+
+* Full Name
+* Phone Number
+* Email Address
+* Course Interested In
+* Message
+
+IMPORTANT:
+Do NOT rely only on WhatsApp button.
+Include full form submission system.
+
+Contact Info:
+
+* Phone: +92 311 9651402
+* Address:
+  Green Acres Town,
+  Mardan, Pakistan
+
+Map Section:
+
+* Embedded Google Map
+* Smooth animated reveal
+
+Footer:
+
+* Modern educational footer
+* Quick links
+* Contact info
+* Inquiry button
+
+Advanced Effects:
+
+* Floating alphabets animation (A-Z learning theme)
+* Gradient background movement
+* Smooth scroll reveal animations
+* Button glow hover effects
+* Section transition blur effects
+* Loading animation with "Learning..." text
+
+Performance:
+
+* Fast loading
+* Mobile responsive
+* SEO optimized
+* Lightweight animations
+
+IMPORTANT FINAL REQUIREMENT:
+Since there is no social media or extra branding, the website must look fully professional using design quality alone. It should feel like a premium international spoken English academy even with minimal real data.
+
+All sections must be visually strong, modern, and highly engaging to attract students instantly.
