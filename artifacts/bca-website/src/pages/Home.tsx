@@ -81,15 +81,98 @@ const navLinks = [
   { name: "Contact",       href: "#contact" },
 ];
 
-const courses = [
-  { title: "Spoken English Course",      icon: <MessageCircle className="w-8 h-8" />, desc: "Communicate fluently with confidence in any setting." },
-  { title: "Basic English Grammar",       icon: <BookOpen      className="w-8 h-8" />, desc: "Master the foundations that power great communication." },
-  { title: "IELTS Preparation Basics",    icon: <Award         className="w-8 h-8" />, desc: "Targeted practice to hit your target band score." },
-  { title: "Matric Coaching",             icon: <GraduationCap className="w-8 h-8" />, desc: "Comprehensive academic support for board exams." },
-  { title: "FSC Coaching",                icon: <FlaskConical  className="w-8 h-8" />, desc: "Excel in science subjects with expert guidance." },
-  { title: "Confidence Building",         icon: <Zap           className="w-8 h-8" />, desc: "Overcome stage fright and command every room." },
-  { title: "Interview Preparation",       icon: <Briefcase     className="w-8 h-8" />, desc: "Nail your dream job with polished presentation." },
-  { title: "Personality Development",     icon: <Star          className="w-8 h-8" />, desc: "Transform how the world sees and hears you." },
+interface Course {
+  title: string;
+  icon: React.ReactNode;
+  tagline: string;
+  duration: string;
+  level: string;
+  color: string;
+  topics: string[];
+  outcome: string;
+}
+
+const courses: Course[] = [
+  {
+    title: "Spoken English Course",
+    icon: <MessageCircle className="w-8 h-8" />,
+    tagline: "Speak freely. Speak fearlessly.",
+    duration: "3 Months",
+    level: "Beginner – Advanced",
+    color: "from-blue-500/20 to-cyan-500/10",
+    topics: ["Daily conversation practice", "Pronunciation & accent clarity", "Listening & comprehension", "Role-play real-life scenarios"],
+    outcome: "Hold confident English conversations in any social or professional setting.",
+  },
+  {
+    title: "Basic English Grammar",
+    icon: <BookOpen className="w-8 h-8" />,
+    tagline: "Build the foundation. Rule the language.",
+    duration: "2 Months",
+    level: "Beginner",
+    color: "from-violet-500/20 to-purple-500/10",
+    topics: ["Parts of speech & sentence structure", "Tenses (present, past, future)", "Articles, prepositions & conjunctions", "Common errors & corrections"],
+    outcome: "Write and speak grammatically correct English with ease and confidence.",
+  },
+  {
+    title: "IELTS Preparation",
+    icon: <Award className="w-8 h-8" />,
+    tagline: "Target your band. Achieve it.",
+    duration: "2–3 Months",
+    level: "Intermediate – Advanced",
+    color: "from-amber-500/20 to-orange-500/10",
+    topics: ["Reading & writing strategies", "Listening test techniques", "Speaking band improvement", "Full-length mock tests with feedback"],
+    outcome: "Achieve your target IELTS band score for study or immigration abroad.",
+  },
+  {
+    title: "Matric Coaching",
+    icon: <GraduationCap className="w-8 h-8" />,
+    tagline: "Ace your board exams.",
+    duration: "Full Academic Year",
+    level: "Grade 9 – 10",
+    color: "from-green-500/20 to-emerald-500/10",
+    topics: ["All core subjects covered", "Past paper practice & analysis", "Exam technique & time management", "Weekly progress assessments"],
+    outcome: "Score high in Matric board exams with thorough subject mastery.",
+  },
+  {
+    title: "FSC Coaching",
+    icon: <FlaskConical className="w-8 h-8" />,
+    tagline: "Science made simple.",
+    duration: "Full Academic Year",
+    level: "Grade 11 – 12",
+    color: "from-teal-500/20 to-cyan-600/10",
+    topics: ["Physics, Chemistry & Biology", "Numericals & concept clarity", "Lab-based question preparation", "Entry test readiness (MDCAT/ECAT)"],
+    outcome: "Qualify entry tests and excel in FSC final exams with deep subject grip.",
+  },
+  {
+    title: "Confidence Building",
+    icon: <Zap className="w-8 h-8" />,
+    tagline: "Overcome fear. Own the room.",
+    duration: "6 Weeks",
+    level: "All Levels",
+    color: "from-yellow-500/20 to-amber-400/10",
+    topics: ["Public speaking exercises", "Body language & eye contact", "Overcoming stage fright", "Debate & group discussion practice"],
+    outcome: "Present yourself powerfully in any situation — interviews, class, or stage.",
+  },
+  {
+    title: "Interview Preparation",
+    icon: <Briefcase className="w-8 h-8" />,
+    tagline: "Walk in prepared. Walk out hired.",
+    duration: "4 Weeks",
+    level: "Intermediate",
+    color: "from-indigo-500/20 to-blue-600/10",
+    topics: ["Common interview Q&A mastery", "Professional English speaking", "Mock interviews with feedback", "CV review & presentation tips"],
+    outcome: "Impress employers and land the job with polished communication skills.",
+  },
+  {
+    title: "Personality Development",
+    icon: <Star className="w-8 h-8" />,
+    tagline: "Become the best version of you.",
+    duration: "2 Months",
+    level: "All Levels",
+    color: "from-pink-500/20 to-rose-500/10",
+    topics: ["Professional etiquette & grooming", "Emotional intelligence training", "Leadership & communication skills", "Goal setting & mindset coaching"],
+    outcome: "Project confidence, authority, and professionalism in every aspect of life.",
+  },
 ];
 
 const reviews = [
@@ -425,36 +508,86 @@ export default function Home() {
             <h2 className="text-4xl md:text-5xl xl:text-6xl font-heading font-black leading-tight mb-4">
               Courses Built for <span className="text-gradient">Real Success</span>
             </h2>
-            <p className="text-muted-foreground text-lg font-light">Comprehensive programs engineered to unlock every student's true potential.</p>
+            <p className="text-muted-foreground text-lg font-light">Hover any card to see full course details. Tap on mobile.</p>
           </motion.div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 perspective-1000">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 perspective-1000">
             {courses.map((course, i) => (
               <motion.div
                 key={i}
-                initial={{ opacity: 0, y: 30 }}
+                initial={{ opacity: 0, y: 35 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ delay: i * 0.08 }}
-                className="group relative h-[260px] w-full transform-style-3d cursor-pointer"
+                transition={{ delay: i * 0.07, duration: 0.5 }}
+                className="group relative h-[340px] w-full transform-style-3d cursor-pointer"
                 data-testid={`card-course-${i}`}
               >
-                {/* Front */}
-                <div className="absolute inset-0 glass-panel p-6 flex flex-col items-center justify-center text-center backface-hidden transition-all duration-600 group-hover:rotate-y-180 hover:border-primary/30">
-                  <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/20 to-accent/10 border border-primary/20 flex items-center justify-center mb-4 text-primary group-hover:text-accent transition-colors">
+                {/* ── FRONT ── */}
+                <div className="absolute inset-0 glass-panel p-6 flex flex-col items-start justify-between backface-hidden transition-all duration-700 group-hover:rotate-y-180 border-white/8 hover:border-primary/25 overflow-hidden">
+                  {/* Background number watermark */}
+                  <span className="absolute -bottom-3 -right-2 text-8xl font-black text-white/[0.04] font-heading select-none leading-none">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+
+                  {/* Icon */}
+                  <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${course.color} border border-white/10 flex items-center justify-center text-primary shrink-0`}>
                     {course.icon}
                   </div>
-                  <h3 className="font-heading font-bold text-base leading-snug">{course.title}</h3>
-                  <p className="text-xs text-muted-foreground mt-2 font-sans">Hover to learn more</p>
+
+                  <div className="mt-auto">
+                    <h3 className="font-heading font-black text-lg leading-snug mb-2">{course.title}</h3>
+                    <p className="text-xs text-muted-foreground font-sans italic leading-relaxed">{course.tagline}</p>
+                    <div className="flex flex-wrap gap-2 mt-4">
+                      <span className="inline-flex items-center gap-1 text-[10px] font-sans font-semibold tracking-wide bg-primary/10 border border-primary/20 text-primary rounded-full px-2.5 py-0.5">
+                        {course.duration}
+                      </span>
+                      <span className="inline-flex items-center gap-1 text-[10px] font-sans font-semibold tracking-wide bg-accent/10 border border-accent/20 text-accent rounded-full px-2.5 py-0.5">
+                        {course.level}
+                      </span>
+                    </div>
+                    <p className="text-[10px] text-muted-foreground/50 mt-3 font-sans flex items-center gap-1">
+                      <span className="inline-block w-3 h-px bg-primary/40" /> Hover to see details
+                    </p>
+                  </div>
                 </div>
-                {/* Back */}
-                <div className="absolute inset-0 glass-panel bg-gradient-to-br from-primary/15 to-accent/10 border-primary/25 p-7 flex flex-col items-center justify-center text-center backface-hidden rotate-y-180 transition-all duration-600">
-                  <p className="font-sans font-medium text-white/90 text-sm leading-relaxed mb-6">{course.desc}</p>
-                  <a href="#contact">
-                    <Button variant="ghost" size="sm" className="rounded-full border border-white/20 hover:bg-white/10 text-sm font-semibold">
-                      Enroll Now
-                    </Button>
-                  </a>
+
+                {/* ── BACK ── */}
+                <div className={`absolute inset-0 glass-panel bg-gradient-to-br ${course.color} border border-white/12 p-5 flex flex-col justify-between backface-hidden rotate-y-180 transition-all duration-700 overflow-hidden`}>
+                  {/* Header */}
+                  <div>
+                    <div className="flex items-center gap-2 mb-3">
+                      <div className="text-primary">{course.icon}</div>
+                      <h3 className="font-heading font-black text-sm leading-tight">{course.title}</h3>
+                    </div>
+                    <div className="w-full h-px bg-gradient-to-r from-primary/40 to-transparent mb-3" />
+
+                    {/* Topics */}
+                    <ul className="space-y-1.5">
+                      {course.topics.map((topic, t) => (
+                        <li key={t} className="flex items-start gap-2 text-xs font-sans text-white/85">
+                          <CheckCircle className="w-3.5 h-3.5 text-accent shrink-0 mt-0.5" />
+                          {topic}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  {/* Outcome + CTA */}
+                  <div>
+                    <div className="bg-black/20 rounded-xl p-3 mb-3 border border-white/8">
+                      <p className="text-[10px] font-heading font-bold text-accent uppercase tracking-widest mb-1">You will achieve</p>
+                      <p className="text-xs text-white/90 font-sans leading-snug">{course.outcome}</p>
+                    </div>
+                    <a href="#contact">
+                      <Button
+                        size="sm"
+                        className="w-full btn-shimmer text-white rounded-xl h-9 text-xs font-bold tracking-wide"
+                        data-testid={`button-enroll-${i}`}
+                      >
+                        Enroll in This Course
+                      </Button>
+                    </a>
+                  </div>
                 </div>
               </motion.div>
             ))}
